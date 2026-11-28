@@ -1,0 +1,45 @@
+models:
+  object: ../../weights/object/pt/object__yolo26l__vietnam_finetuned_1280p.pt
+  plate: ../../weights/plate/pt/plate__yolo11l__morsetech-huggingface-v1l.pt
+  characters: ../../weights/character/pt/character__yolo11l__plate_char_b16.pt
+
+tracker:
+  config: botsort_portable.yaml
+
+runtime:
+  device: "0"
+  frame_stride: 1
+  save_video: false
+  precision: fp16
+  prefetch_frames: 8
+  microbatch_frames: 4
+  profile: true
+
+object:
+  imgsz: 1280
+  conf: 0.10
+  iou: 0.70
+  max_det: 300
+
+plate:
+  imgsz: 640
+  conf: 0.25
+  iou: 0.50
+  vehicle_padding: 0.10
+  plate_padding: 0.10
+  scan_every_n_frames: 1
+  min_width: 24
+  min_height: 8
+  batch_size: 8
+  rect: false
+
+characters:
+  imgsz: 640
+  conf: 0.25
+  iou: 0.50
+  batch_size: 8
+  rect: false
+
+aggregation:
+  # Pipeline gốc: vote theo toàn bộ chuỗi bằng tổng character confidence.
+  min_character_confidence: 0.35

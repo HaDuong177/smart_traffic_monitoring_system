@@ -1,0 +1,17 @@
+tracker_type: botsort
+track_high_thresh: 0.25
+track_low_thresh: 0.10
+new_track_thresh: 0.25
+track_buffer: 60
+match_thresh: 0.80
+fuse_score: true
+gmc_method: sparseOptFlow
+proximity_thresh: 0.50
+appearance_thresh: 0.80
+with_reid: true
+# Explicit fallback because a TensorRT detector cannot expose native backbone features.
+# Ultralytics resolves this field against the process working directory rather
+# than against this YAML, so keep the deployment path explicit.
+# Ultralytics resolves this path from the process working directory.
+# Run commands from the repository root as documented in the top-level README.
+model: weights/reid/yolo26n-cls.pt

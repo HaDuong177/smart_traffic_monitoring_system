@@ -1,0 +1,144 @@
+{
+  "source_image": "docs/_generated_assets\\ai_rewrite_20260907\\frame_input_9s244.jpg",
+  "annotated_image": "annotated.jpg",
+  "device": "0",
+  "elapsed_seconds": 2.41298,
+  "models": {
+    "object": {
+      "path": "weights/object/engine/object__yolo26l__mapillary6_1280p.engine",
+      "sha256": "983cf7093a702f8f9939b382a617cdf4a7cec8425f3813b4458ea7ae223f1086",
+      "classes": [
+        "person",
+        "bicycle",
+        "bus",
+        "car",
+        "motorcycle",
+        "truck"
+      ]
+    },
+    "plate": {
+      "path": "weights/plate/engine/plate__yolo11l__morsetech-huggingface-v1l.engine",
+      "sha256": "e29069192d507cbb008baeb1e5784bbe70bdc5d2cb0b25071ef019bd9ae88242",
+      "classes": [
+        "License_Plate"
+      ]
+    },
+    "characters": {
+      "path": "weights/character/engine/character__yolo11l__plate_char_b16.engine",
+      "sha256": "23cb0e2edb544a801b3beeec87a0d0f5eec208953228e6590b7d7bffb2e305c9",
+      "classes": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "K",
+        "L",
+        "M",
+        "N",
+        "P",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "X",
+        "Y",
+        "Z"
+      ]
+    }
+  },
+  "objects": [
+    {
+      "id": 1,
+      "class": "motorcycle",
+      "confidence": 0.856934,
+      "bbox_xyxy": [
+        191.0,
+        481.0,
+        232.0,
+        557.5
+      ]
+    },
+    {
+      "id": 2,
+      "class": "car",
+      "confidence": 0.844727,
+      "bbox_xyxy": [
+        655.0,
+        445.75,
+        720.0,
+        536.0
+      ]
+    },
+    {
+      "id": 3,
+      "class": "motorcycle",
+      "confidence": 0.715332,
+      "bbox_xyxy": [
+        191.5,
+        540.0,
+        337.5,
+        658.5
+      ]
+    },
+    {
+      "id": 4,
+      "class": "car",
+      "confidence": 0.533203,
+      "bbox_xyxy": [
+        444.5,
+        443.75,
+        499.0,
+        477.75
+      ]
+    },
+    {
+      "id": 5,
+      "class": "motorcycle",
+      "confidence": 0.529297,
+      "bbox_xyxy": [
+        348.0,
+        615.5,
+        524.0,
+        814.5
+      ]
+    },
+    {
+      "id": 6,
+      "class": "motorcycle",
+      "confidence": 0.350342,
+      "bbox_xyxy": [
+        480.0,
+        556.5,
+        579.0,
+        688.5
+      ]
+    },
+    {
+      "id": 7,
+      "class": "motorcycle",
+      "confidence": 0.346924,
+      "bbox_xyxy": [
+        610.5,
+        517.0,
+        661.5,
+        588.0
+      ]
+    }
+  ],
+  "plates": []
+}

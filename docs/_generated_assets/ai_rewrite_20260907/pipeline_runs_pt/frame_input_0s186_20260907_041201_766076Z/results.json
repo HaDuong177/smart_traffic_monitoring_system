@@ -1,0 +1,510 @@
+{
+  "source_image": "docs/_generated_assets\\ai_rewrite_20260907\\frame_input_0s186.jpg",
+  "annotated_image": "annotated.jpg",
+  "device": "0",
+  "elapsed_seconds": 3.265608,
+  "models": {
+    "object": {
+      "path": "weights/object/pt/object__yolo26l__mapillary6_1280p.pt",
+      "sha256": "254c62efdb496e8415b28abe64dc3b67f51134d7cef167b91657faddf4377853",
+      "classes": [
+        "person",
+        "bicycle",
+        "bus",
+        "car",
+        "motorcycle",
+        "truck"
+      ]
+    },
+    "plate": {
+      "path": "weights/plate/pt/plate__yolo11l__morsetech-huggingface-v1l.pt",
+      "sha256": "f3d25e066e4ff41c64c2bcbf4fd35fa85abaad5a37769b61c804de8f3291ff2c",
+      "classes": [
+        "License_Plate"
+      ]
+    },
+    "characters": {
+      "path": "weights/character/pt/character__yolo11l__plate_char_b16.pt",
+      "sha256": "81ae55228ed8f50d07f34e0c8672e08237174bf172cc022fd582bdc9f9d55453",
+      "classes": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "K",
+        "L",
+        "M",
+        "N",
+        "P",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "X",
+        "Y",
+        "Z"
+      ]
+    }
+  },
+  "objects": [
+    {
+      "id": 1,
+      "class": "motorcycle",
+      "confidence": 0.933105,
+      "bbox_xyxy": [
+        248.5,
+        545.5,
+        334.0,
+        655.0
+      ]
+    },
+    {
+      "id": 2,
+      "class": "car",
+      "confidence": 0.908203,
+      "bbox_xyxy": [
+        566.0,
+        480.5,
+        643.0,
+        522.0
+      ]
+    },
+    {
+      "id": 3,
+      "class": "car",
+      "confidence": 0.571777,
+      "bbox_xyxy": [
+        519.5,
+        483.75,
+        574.0,
+        517.0
+      ]
+    },
+    {
+      "id": 4,
+      "class": "motorcycle",
+      "confidence": 0.350342,
+      "bbox_xyxy": [
+        0.0,
+        519.5,
+        300.0,
+        885.0
+      ]
+    },
+    {
+      "id": 5,
+      "class": "car",
+      "confidence": 0.309082,
+      "bbox_xyxy": [
+        0.0,
+        446.25,
+        33.0,
+        468.0
+      ]
+    },
+    {
+      "id": 6,
+      "class": "motorcycle",
+      "confidence": 0.250977,
+      "bbox_xyxy": [
+        615.0,
+        509.0,
+        675.5,
+        598.5
+      ]
+    },
+    {
+      "id": 7,
+      "class": "motorcycle",
+      "confidence": 0.222656,
+      "bbox_xyxy": [
+        537.5,
+        567.0,
+        619.0,
+        716.0
+      ]
+    },
+    {
+      "id": 8,
+      "class": "motorcycle",
+      "confidence": 0.17334,
+      "bbox_xyxy": [
+        585.0,
+        500.5,
+        633.0,
+        623.0
+      ]
+    },
+    {
+      "id": 9,
+      "class": "car",
+      "confidence": 0.167725,
+      "bbox_xyxy": [
+        0.0,
+        519.5,
+        300.0,
+        885.0
+      ]
+    },
+    {
+      "id": 10,
+      "class": "motorcycle",
+      "confidence": 0.149048,
+      "bbox_xyxy": [
+        620.5,
+        568.0,
+        663.5,
+        600.5
+      ]
+    },
+    {
+      "id": 11,
+      "class": "motorcycle",
+      "confidence": 0.146118,
+      "bbox_xyxy": [
+        606.5,
+        530.5,
+        668.0,
+        605.0
+      ]
+    },
+    {
+      "id": 12,
+      "class": "motorcycle",
+      "confidence": 0.113586,
+      "bbox_xyxy": [
+        594.5,
+        496.75,
+        612.5,
+        523.0
+      ]
+    },
+    {
+      "id": 13,
+      "class": "motorcycle",
+      "confidence": 0.10376,
+      "bbox_xyxy": [
+        504.0,
+        499.0,
+        561.5,
+        636.0
+      ]
+    }
+  ],
+  "plates": [
+    {
+      "id": 1,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "motorcycle",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "car",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "car",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "motorcycle",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "car",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "motorcycle",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "motorcycle",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "motorcycle",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "car",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "motorcycle",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "motorcycle",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "motorcycle",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "",
+      "status": "unknown",
+      "confidence": 0.0,
+      "vehicle_class": "motorcycle",
+      "observation_count": 0,
+      "appearances": [
+        {
+          "start_frame": 0,
+          "end_frame": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 0.0,
+          "start_time": "00:00:00.000",
+          "end_time": "00:00:00.000",
+          "first_read_frame": -1,
+          "best_frame": -1,
+          "track_ids": [
+            13
+          ]
+        }
+      ]
+    }
+  ]
+}

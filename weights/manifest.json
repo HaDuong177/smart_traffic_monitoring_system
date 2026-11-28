@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "weights": [
+    {
+      "file": "object/pt/object__yolo26l__coco80_1280p.pt",
+      "role": "object",
+      "bytes": 53211173,
+      "sha256": "9fe3c544f2b19bebad7ea41e76d7ad3d88b7c2f10d11d24430c5311f6b32db26"
+    },
+    {
+      "file": "object/pt/object__yolo26l__mapillary6_1280p.pt",
+      "role": "object_mapillary",
+      "bytes": 157995106,
+      "sha256": "254c62efdb496e8415b28abe64dc3b67f51134d7cef167b91657faddf4377853"
+    },
+    {
+      "file": "plate/pt/plate__yolo11s_obb__licenseplates_bsd_bsv_320p.pt",
+      "role": "plate_obb",
+      "bytes": 78383843,
+      "sha256": "936e684e561315bbd4ed14dea4aa2d7a50fd57dbfc5c952b61c9c1d6f8f93e9c"
+    },
+    {
+      "file": "plate/pt/plate__yolo11l__morsetech-huggingface-v1l.pt",
+      "role": "plate_detect",
+      "bytes": 51189266,
+      "sha256": "f3d25e066e4ff41c64c2bcbf4fd35fa85abaad5a37769b61c804de8f3291ff2c"
+    },
+    {
+      "file": "character/pt/character__yolo11l__plate_char_b16.pt",
+      "role": "characters",
+      "bytes": 51248153,
+      "sha256": "81ae55228ed8f50d07f34e0c8672e08237174bf172cc022fd582bdc9f9d55453"
+    },
+    {
+      "file": "reid/yolo26n-cls.pt",
+      "role": "reid",
+      "bytes": 5786434,
+      "sha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81"
+    }
+  ]
+}
+

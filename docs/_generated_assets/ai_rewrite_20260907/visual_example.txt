@@ -1,0 +1,5 @@
+track_id=13
+vehicle_class=motorcycle
+vehicle_confidence=0.303955
+plate_confidence=0.745605
+raw_text=29P/1387

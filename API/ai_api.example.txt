@@ -1,0 +1,12 @@
+# Ví dụ cấu hình API; không điền credential hoặc token thật vào repository.
+
+AI_API_BASE_URL=http://server-address
+AI_API_USERNAME=replace_me
+AI_API_PASSWORD=replace_me
+
+# Worker queue
+python API/process_video_api_gpu.py --watch
+
+# Local HTTP API
+python API/process_video_api_gpu.py --serve --port 8000
+

@@ -1,0 +1,46 @@
+# Selected benchmark winner: all detectors in TensorRT, explicit local ReID.
+models:
+  object: ../../weights/object/engine/object__yolo26l__coco80_1280p.engine
+  plate: ../../weights/plate/engine/plate__yolo11s_obb__licenseplates_bsd_bsv_320p.engine
+  characters: ../../weights/character/engine/character__yolo11l__plate_char_b16.engine
+
+tracker:
+  config: botsort_tensorrt_reid.yaml
+
+runtime:
+  device: "0"
+  frame_stride: 1
+  save_video: false
+  precision: fp16
+  prefetch_frames: 8
+  microbatch_frames: 4
+  profile: true
+
+object:
+  imgsz: 1280
+  conf: 0.25
+  iou: 0.70
+  max_det: 300
+
+plate:
+  imgsz: 320
+  conf: 0.25
+  iou: 0.50
+  vehicle_padding: 0.10
+  plate_padding: 0.10
+  scan_every_n_frames: 1
+  min_width: 24
+  min_height: 8
+  batch_size: 8
+  rect: false
+
+characters:
+  imgsz: 640
+  conf: 0.25
+  iou: 0.50
+  batch_size: 8
+  rect: false
+
+aggregation:
+  min_character_confidence: 0.35
+  min_track_duration_seconds: 0.5
